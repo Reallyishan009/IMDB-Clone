@@ -22,12 +22,25 @@ A modern, feature-rich IMDb-inspired web application for browsing movies and TV 
 ## 🛠️ Tech Stack
 
 - **Frontend:** React, TypeScript, Vite
-- **UI:** Shadcn UI, TailwindCSS
+- **UI:** shadcn/ui, Tailwind CSS 3
 - **State Management:** Redux Toolkit
 - **API:** [TMDB API](https://www.themoviedb.org/documentation/api)
 - **Deployment:** Vercel
 
 ---
+
+## 🚀 Run locally
+
+Needs Node.js 18+ and a free [TMDB API key](https://www.themoviedb.org/settings/api).
+
+```bash
+cd client
+npm install
+echo "VITE_TMDB_API_KEY=your_key_here" > .env
+npm run dev
+```
+
+Pages: Home, Movies, Movie details (trailer, cast, crew), Watchlist (Redux Toolkit, saved to `localStorage`).
 
 ## 📦 Deployment
 
